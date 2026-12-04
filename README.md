@@ -37,7 +37,7 @@ Compute and model access to push formal verification further: larger Lean develo
 
 ## Links
 
-- **Results & methods:** [lean4-formalization-portfolio](https://github.com/zxyymx213253830-glitch/lean4-formalization-portfolio)
+- **Results & methods:** [lean4-formalization-portfolio](https://github.com/jinzi-2026/lean4-formalization-portfolio)
 - **Contact:** open an issue on any repo, or reach me via the email on my GitHub profile
 
 ---
